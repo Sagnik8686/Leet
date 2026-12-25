@@ -417,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Sagnik8686/Leet/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Sagnik8686/Leet/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/Sagnik8686/Leet/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/Sagnik8686/Leet/tree/master/0180-consecutive-numbers) |
