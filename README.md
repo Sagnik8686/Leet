@@ -414,4 +414,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sagnik8686/Leet/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Database
+|  |
+| ------- |
+| [0184-department-highest-salary](https://github.com/Sagnik8686/Leet/tree/master/0184-department-highest-salary) |
 <!---LeetCode Topics End-->
