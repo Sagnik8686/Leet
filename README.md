@@ -443,4 +443,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/Sagnik8686/Leet/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/Sagnik8686/Leet/tree/master/1075-project-employees-i) |
 | [1484-group-sold-products-by-the-date](https://github.com/Sagnik8686/Leet/tree/master/1484-group-sold-products-by-the-date) |
+| [1527-patients-with-a-condition](https://github.com/Sagnik8686/Leet/tree/master/1527-patients-with-a-condition) |
 <!---LeetCode Topics End-->
