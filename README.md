@@ -444,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1075-project-employees-i](https://github.com/Sagnik8686/Leet/tree/master/1075-project-employees-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Sagnik8686/Leet/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1193-monthly-transactions-i](https://github.com/Sagnik8686/Leet/tree/master/1193-monthly-transactions-i) |
+| [1280-students-and-examinations](https://github.com/Sagnik8686/Leet/tree/master/1280-students-and-examinations) |
 | [1484-group-sold-products-by-the-date](https://github.com/Sagnik8686/Leet/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Sagnik8686/Leet/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/Sagnik8686/Leet/tree/master/1527-patients-with-a-condition) |
