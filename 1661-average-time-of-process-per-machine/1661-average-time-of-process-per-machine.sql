@@ -1,3 +1,13 @@
 # Write your MySQL query statement below
-select machine_id,round(avg(case when activity_type='end' then timestamp
-else -timestamp end)*2,3) as processing_time from Activity group by  machine_id;
+SELECT
+    machine_id,
+    ROUND(
+        AVG(
+            CASE
+                WHEN activity_type = 'end' THEN timestamp
+                ELSE -timestamp
+            END
+        ) * 2, 3
+    ) AS processing_time
+FROM Activity
+GROUP BY machine_id;
