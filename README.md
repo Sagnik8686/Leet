@@ -455,4 +455,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1484-group-sold-products-by-the-date](https://github.com/Sagnik8686/Leet/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Sagnik8686/Leet/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/Sagnik8686/Leet/tree/master/1527-patients-with-a-condition) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Sagnik8686/Leet/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
